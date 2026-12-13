@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 70" width="1200" height="70" role="img" aria-label="git push origin la-suite">
+<title>À suivre</title>
+<rect width="1200" height="70" rx="14" fill="#0d1117"/>
+<text x="60" y="43" font-family="'Courier New', Consolas, monospace" font-size="20" fill="#8b949e">$ git push origin <tspan fill="#3fb950">la-suite</tspan><tspan fill="#e6edf3" dx="8">█</tspan></text>
+<text x="1140" y="43" text-anchor="end" font-family="'Courier New', Consolas, monospace" font-size="16" fill="#e3b341">merci de la visite ✦</text>
+</svg>
