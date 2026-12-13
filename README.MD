@@ -8,7 +8,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/remote-linkedin-58a6ff?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/ludovic-bouzac/)
 [![Email](https://img.shields.io/badge/remote-mail-a371f7?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117)](mailto:bouzacludovic@gmail.com)
-[![Site](https://img.shields.io/badge/remote-trantors.cc-3fb950?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0d1117)](https://trantors.cc)
 ![Vues](https://komarev.com/ghpvc/?username=LBouzac&style=flat-square&color=e3b341&label=git%20fetch)
 
 </div>
@@ -125,7 +124,6 @@ Date:   juillet 2023 - juillet 2024
 | --- | --- |
 | `linkedin` | [linkedin.com/in/ludovic-bouzac](https://www.linkedin.com/in/ludovic-bouzac/) |
 | `mail` | [bouzacludovic@gmail.com](mailto:bouzacludovic@gmail.com) |
-| `site` | [trantors.cc](https://trantors.cc) |
 | `github` | [github.com/LBouzac](https://github.com/LBouzac) |
 
 <div align="center">
