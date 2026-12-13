@@ -1,19 +1,23 @@
 <div align="center">
 
-<img src="./assets/banner-sc.svg" alt="Ludovic Bouzac, pilote full-stack, développeur" width="100%" />
+<img src="./assets/banner-sc.svg" alt="Ludovic Bouzac, développeur full-stack" width="100%" />
 
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-ludovic--bouzac-4fd1ff?style=flat-square&labelColor=04111b)](https://www.linkedin.com/in/ludovic-bouzac/)
 [![Email](https://img.shields.io/badge/EMAIL-bouzacludovic%40gmail.com-ff9f1a?style=flat-square&labelColor=04111b)](mailto:bouzacludovic@gmail.com)
+[![Site](https://img.shields.io/badge/SITE-trantors.cc-b48cff?style=flat-square&labelColor=04111b)](https://trantors.cc)
 
 </div>
 
 ## À propos
 
-Étudiant en **Master Informatique à l'IPI (Toulouse)** et développeur en alternance chez **Proges**, je conçois des applications complètes, de la base de données à l'interface. Je travaille au quotidien en **C#** et **PostgreSQL**.
+Étudiant en **Master Informatique à l'IPI (Toulouse)** et développeur en alternance chez **Proges**, je conçois des applications complètes, de la base de données à l'interface. Au quotidien, je code en **C#** avec **PostgreSQL**.
 
-Rigoureux et à l'aise en équipe, j'aime comprendre toute la chaîne : du code jusqu'aux réseaux et aux serveurs **Linux** que je fais tourner chez moi sous **Proxmox**. J'intègre l'IA (**Claude**, **Claude Code**, **Hermes Agent**) dans mon workflow pour aller plus vite sans sacrifier la qualité.
+Rigoureux et à l'aise en équipe, j'aime maîtriser toute la chaîne : le code, mais aussi le réseau et les serveurs **Linux** de mon homelab sous **Proxmox**. J'utilise l'IA (**Claude**, **Claude Code**, **Hermes Agent**) pour aller plus vite sans sacrifier la qualité.
+
+> [!NOTE]
+> **Position actuelle** : développeur en alternance chez Proges (Labège) · Master Informatique à l'IPI, promo 2027.
 
 <div align="center">
 
@@ -37,32 +41,43 @@ Rigoureux et à l'aise en équipe, j'aime comprendre toute la chaîne : du code 
 
 </div>
 
-| Période | Diplôme | Établissement |
-| --- | --- | --- |
-| 2025 - 2027 | Master Informatique (C#, Java, Kotlin, UML, conception logicielle) | IPI, Toulouse |
-| 2024 - 2025 | Bachelor CDAN (Python, Angular, UML, Kotlin, Java), diplôme obtenu | IPI, Toulouse |
-| 2022 - 2024 | BTS SIO option SLAM (PHP, Java, SQL, UML), diplôme obtenu | Institut Limayrac, Toulouse |
-| 2019 - 2022 | Bac pro Systèmes Numériques option RISC (réseaux), diplôme obtenu | Lycée Jules Fil, Carcassonne |
+<details>
+<summary><b>Détail des formations</b></summary>
+<br/>
+
+| Période | Diplôme | Établissement | Statut |
+| --- | --- | --- | --- |
+| 2025 - 2027 | **Master Informatique** · C#, Java, Kotlin, UML, conception logicielle | IPI, Toulouse | 🛰️ En cours |
+| 2024 - 2025 | **Bachelor CDAN** · Python, Angular, Kotlin, Java, UML | IPI, Toulouse | ✅ Obtenu |
+| 2022 - 2024 | **BTS SIO option SLAM** · PHP, Java, SQL, UML | Institut Limayrac, Toulouse | ✅ Obtenu |
+| 2019 - 2022 | **Bac pro SN option RISC** · réseaux | Lycée Jules Fil, Carcassonne | ✅ Obtenu |
+
+</details>
 
 ## Journal de bord
 
 ### Proges : développeur en alternance
 `Labège  |  novembre 2024 - aujourd'hui`
 
-Éditeur de logiciels : je participe à l'évolution du produit et aux outils internes.
+Éditeur de logiciels : je contribue à l'évolution du produit et aux outils internes.
 
 - **Logiciel Proges** : conception et développement de fenêtres pour la prochaine version
 - **Qualité** : mise en place de tests unitaires pour fiabiliser le code
-- **Site web** : refonte de plusieurs parties du site de l'entreprise
-- **CRM interne** : développement d'un CRM d'entreprise pour gérer les clients, les devis et leur suivi
+- **CRM interne** : développement d'un CRM pour gérer les clients, les devis et leur suivi
+- **Site web** : refonte de plusieurs sections du site de l'entreprise
 - **Stack** : `C#` · `PostgreSQL`
 
-### Anras DIME Saint-Jean : développeur en alternance
+<details>
+<summary><b>Anras DIME Saint-Jean : développeur en alternance</b> · <code>juillet 2023 - juillet 2024</code></summary>
+<br/>
+
 `Plaisance-du-Touch  |  juillet 2023 - juillet 2024`
 
-- **Gestion des horaires** : développement d'un site web de suivi des variations d'horaire, de la base de données à l'envoi des notifications par e-mail
+- **Gestion des horaires** : site web de suivi des variations d'horaire, de la base de données jusqu'aux notifications par e-mail
+- **Support terrain** : installation et dépannage de logiciels sur les différents sites de la DIME
 - **Stack** : `PHP` · `SQL` · `JavaScript` · `Composer` · `sendMail`
-- **Support terrain** : interventions sur les différents sites de la DIME Saint-Jean pour installer et dépanner des logiciels
+
+</details>
 
 ## Projets
 
@@ -73,7 +88,10 @@ Rigoureux et à l'aise en équipe, j'aime comprendre toute la chaîne : du code 
 </tr>
 </table>
 
-- [**kermesse.site**](https://kermesse.site) : jeu que j'ai créé sur le site **kermesse.site**.
+- [**kermesse.site**](https://kermesse.site) : jeu web que j'ai conçu et développé, jouable directement dans le navigateur.
+
+> [!TIP]
+> Les autres projets sont dans l'onglet [Repositories](https://github.com/LBouzac?tab=repositories).
 
 ## Contact
 
@@ -81,4 +99,5 @@ Rigoureux et à l'aise en équipe, j'aime comprendre toute la chaîne : du code 
 | --- | --- |
 | LinkedIn | [linkedin.com/in/ludovic-bouzac](https://www.linkedin.com/in/ludovic-bouzac/) |
 | E-mail | [bouzacludovic@gmail.com](mailto:bouzacludovic@gmail.com) |
+| Site | [trantors.cc](https://trantors.cc) |
 | GitHub | [github.com/LBouzac](https://github.com/LBouzac) |
