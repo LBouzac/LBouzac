@@ -6,6 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=3FB950&center=true&vCenter=true&width=640&height=40&lines=%24+git+commit+-m+%22C%23+%2B+PostgreSQL+au+quotidien%22;%24+git+commit+-m+%22Homelab+Proxmox+%2B+agents+IA%22;%24+git+commit+-m+%22En+train+d'apprendre+Rust%22;%24+git+checkout+-b+alternance-2027" alt="$ git commit -m ..." />
 </a>
 
+[![Portfolio](https://img.shields.io/badge/remote-portfolio-3fb950?style=flat-square&logo=githubpages&logoColor=white&labelColor=0d1117)](https://lbouzac.github.io/Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/remote-linkedin-58a6ff?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/ludovic-bouzac/)
 [![Email](https://img.shields.io/badge/remote-mail-a371f7?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117)](mailto:bouzacludovic@gmail.com)
 ![Vues](https://komarev.com/ghpvc/?username=LBouzac&style=flat-square&color=e3b341&label=git%20fetch)
@@ -122,6 +123,7 @@ Date:   juillet 2023 - juillet 2024
 
 | Remote | URL |
 | --- | --- |
+| `portfolio` | [lbouzac.github.io/Portfolio](https://lbouzac.github.io/Portfolio/) |
 | `linkedin` | [linkedin.com/in/ludovic-bouzac](https://www.linkedin.com/in/ludovic-bouzac/) |
 | `mail` | [bouzacludovic@gmail.com](mailto:bouzacludovic@gmail.com) |
 | `github` | [github.com/LBouzac](https://github.com/LBouzac) |
